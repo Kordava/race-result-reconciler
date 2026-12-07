@@ -1,0 +1,1 @@
+[{"complete": true, "finalized_at_second": 1, "judge": "clear", "missing": [], "race": "R1", "timer_ms": 630}, {"complete": true, "finalized_at_second": 2, "judge": "clear", "missing": [], "race": "R2", "timer_ms": 721}, {"complete": false, "finalized_at_second": 7, "judge": null, "missing": ["judge"], "race": "R3", "timer_ms": 594}]
